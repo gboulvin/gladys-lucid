@@ -13,5 +13,14 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the Lucid integration, created from the Gladys JavaScript template.
+- One device per Lucid vehicle: battery level, estimated range, charging, plugged in, odometer and door lock (lockable from Gladys).
+- Scene triggers `charging_started` and `charging_stopped`, scene actions `refresh_vehicle` and `lock_vehicle`, and the `vehicle_status` dashboard widget.
+- Account configuration (email, password, region, refresh interval) and a "Test the connection" action.
+- Manifest texts and documentation in English, French, German and Spanish.
+- The Lucid cloud client (`src/lucid-api.js`) is a documented boundary only: the reverse-engineered gRPC protocol is not implemented yet, so no vehicle can be read for now.
+
+### Changed
+
+- The cloud is the only transport; the template's demo devices, weather driver, scenes and widget were removed.
 
 [Unreleased]: https://github.com/gboulvin/gladys-lucid/commits/main
