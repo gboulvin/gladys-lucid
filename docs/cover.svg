@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14161a"/>
+      <stop offset="1" stop-color="#2b2f36"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9a46a"/>
+      <stop offset="1" stop-color="#f1e0bd"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <!-- car silhouette, side view -->
+  <path d="M130 330 C150 285 215 262 300 252 C360 215 470 205 540 235 C600 245 660 262 685 300 L690 330 Z" fill="#3a3f48" stroke="url(#glow)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M318 255 C370 228 455 224 515 244 L330 262 Z" fill="#1c1f24"/>
+  <circle cx="250" cy="335" r="44" fill="#14161a" stroke="url(#glow)" stroke-width="6"/>
+  <circle cx="250" cy="335" r="16" fill="#c9a46a"/>
+  <circle cx="570" cy="335" r="44" fill="#14161a" stroke="url(#glow)" stroke-width="6"/>
+  <circle cx="570" cy="335" r="16" fill="#c9a46a"/>
+  <!-- lightning bolt -->
+  <path d="M410 120 L370 190 H405 L390 245 L450 165 H414 Z" fill="#f1e0bd" transform="translate(0,-40)"/>
+  <text x="400" y="445" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="14" fill="#f1e0bd">LUCID</text>
+  <text x="400" y="490" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" letter-spacing="6" fill="#c9a46a">AIR · GRAVITY</text>
+</svg>
